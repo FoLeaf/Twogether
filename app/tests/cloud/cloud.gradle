@@ -1,0 +1,11 @@
+def folder = new File(gradle.startParameter.currentDir, 'app/tests/cloud')
+beforeProject { project ->
+    project.plugins.withId('com.android.application') {
+        project.androidComponents.finalizeDsl { android ->
+            android.defaultConfig.applicationId = 'app.couplespace.twogether.cloudqa'
+            android.sourceSets.debug.java.srcDir(new File(folder, 'src'))
+            android.sourceSets.debug.manifest.srcFile(new File(folder, 'AndroidManifest.xml'))
+        }
+        project.layout.buildDirectory.set(new File(System.getProperty('java.io.tmpdir'), 'twogether-cloud-qa'))
+    }
+}

@@ -1,0 +1,41 @@
+name: twogether-alpha
+
+services:
+  pocketbase:
+    image: "twogether-alpha:${TWOGETHER_RELEASE:?Set TWOGETHER_RELEASE}"
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    user: "${TWOGETHER_UID:?Set TWOGETHER_UID}:${TWOGETHER_GID:?Set TWOGETHER_GID}"
+    restart: unless-stopped
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    environment:
+      TZ: Asia/Shanghai
+      COUPLE_INVITE_CODE: "${COUPLE_INVITE_CODE:?Set COUPLE_INVITE_CODE}"
+      TWOGETHER_OTA_MANIFEST: /ota/current.json
+    ports:
+      - "127.0.0.1:${TWOGETHER_PORT:-18091}:8090"
+    tmpfs:
+      - /tmp:mode=1777,size=256m
+    volumes:
+      - type: bind
+        source: "${TWOGETHER_DATA_DIR:?Set TWOGETHER_DATA_DIR}"
+        target: /pb/pb_data
+        bind:
+          create_host_path: false
+      - type: bind
+        source: "${TWOGETHER_OTA_STATE_DIR:-/srv/twogether-alpha/ota/state}"
+        target: /ota
+        read_only: true
+        bind:
+          create_host_path: false
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:8090/api/health"]
+      interval: 10s
+      timeout: 3s
+      start_period: 5s
+      retries: 3

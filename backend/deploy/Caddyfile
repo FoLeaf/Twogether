@@ -1,0 +1,39 @@
+couple.example.com {
+	@client {
+		path /api/health /api/realtime /api/files/token
+		path /api/files/spaces/* /api/files/messages/* /api/files/journals/* /api/files/album/* /api/files/checklist/*
+		path /api/collections/members/auth-with-password /api/collections/members/auth-refresh
+		path /api/collections/spaces/records /api/collections/spaces/records/*
+		path /api/collections/messages/records /api/collections/messages/records/*
+		path /api/collections/receipts/records /api/collections/receipts/records/*
+		path /api/collections/album/records /api/collections/album/records/*
+		path /api/collections/dates/records /api/collections/dates/records/*
+		path /api/collections/checklist/records /api/collections/checklist/records/*
+		path /api/collections/moods/records /api/collections/moods/records/*
+		path /api/couple/password /api/couple/read /api/couple/recall/* /api/couple/share/*
+		path /api/couple/register /api/couple/pairing /api/couple/profile
+		path /api/files/portraits/* /api/collections/portraits/records /api/collections/portraits/records/*
+		path /api/couple/letters /api/couple/letters/* /api/couple/shared-events/*
+		path /api/collections/shared_events/records /api/collections/shared_events/records/*
+		path /api/couple/reaction/*
+		path /api/couple/mood /api/couple/mood/* /api/couple/location /api/couple/location/* /api/couple/location-exchange/*
+		path /api/couple/period /api/couple/period/* /api/couple/period-preferences /api/couple/usage /api/couple/usage/*
+		path /api/couple/questions /api/couple/questions/* /api/couple/footprints/* /api/couple/steps /api/couple/steps/*
+	}
+	@journals path /api/collections/journals/records /api/collections/journals/records/*
+	handle @journals {
+		request_body {
+			max_size 385MiB
+		}
+		reverse_proxy 127.0.0.1:8090
+	}
+	handle @client {
+		request_body {
+			max_size 128MiB
+		}
+		reverse_proxy 127.0.0.1:8090
+	}
+	handle {
+		respond 404
+	}
+}

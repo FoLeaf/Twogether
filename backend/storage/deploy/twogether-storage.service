@@ -1,0 +1,50 @@
+[Unit]
+Description=Twogether media grants
+After=network-online.target twogether-alpha.service
+Wants=network-online.target
+RequiresMountsFor=/srv/twogether-storage /var/lib/twogether-storage
+StartLimitBurst=5
+StartLimitIntervalSec=120
+
+[Service]
+User=twogether-storage
+Group=twogether-storage
+WorkingDirectory=/srv/twogether-storage/current
+EnvironmentFile=/etc/twogether-storage/storage.env
+LoadCredential=wrap.key:/etc/twogether-storage/wrap.key
+Environment=GOMEMLIMIT=64MiB GOMAXPROCS=2
+StateDirectory=twogether-storage
+StateDirectoryMode=0700
+ExecStart=/srv/twogether-storage/current/twogether-storage
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=42
+UMask=0077
+LimitCORE=0
+LimitNOFILE=4096
+MemoryHigh=96M
+MemoryMax=144M
+TasksMax=48
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectClock=yes
+ProtectHostname=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectKernelLogs=yes
+ProtectControlGroups=yes
+ProtectProc=invisible
+CapabilityBoundingSet=
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX AF_NETLINK
+RestrictNamespaces=yes
+RestrictSUIDSGID=yes
+RestrictRealtime=yes
+LockPersonality=yes
+MemoryDenyWriteExecute=yes
+SystemCallArchitectures=native
+
+[Install]
+WantedBy=multi-user.target

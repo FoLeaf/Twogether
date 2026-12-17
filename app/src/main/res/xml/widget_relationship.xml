@@ -1,0 +1,9 @@
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/widget_relationship"
+    android:previewImage="@drawable/widget_preview_garden"
+    android:initialLayout="@layout/date_widget"
+    android:minWidth="250dp" android:minHeight="110dp"
+    android:minResizeWidth="110dp" android:minResizeHeight="48dp"
+    android:resizeMode="horizontal|vertical"
+    android:updatePeriodMillis="1800000"
+    android:widgetCategory="home_screen" />

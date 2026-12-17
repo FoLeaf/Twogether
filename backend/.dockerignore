@@ -1,0 +1,8 @@
+**
+!pocketbase
+!pb_hooks/
+!pb_hooks/*.js
+!pb_migrations/
+!pb_migrations/*.js
+!deploy/
+!deploy/Dockerfile

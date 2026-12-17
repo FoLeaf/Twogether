@@ -1,0 +1,10 @@
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/widget_letter"
+    android:previewImage="@drawable/widget_preview_letter"
+    android:initialLayout="@layout/garden_widget"
+    android:minWidth="250dp" android:minHeight="48dp"
+    android:minResizeWidth="110dp" android:minResizeHeight="48dp"
+    android:targetCellWidth="4" android:targetCellHeight="1"
+    android:resizeMode="horizontal|vertical"
+    android:updatePeriodMillis="1800000"
+    android:widgetCategory="home_screen" />

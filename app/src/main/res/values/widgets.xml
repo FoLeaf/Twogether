@@ -1,0 +1,11 @@
+<resources>
+    <string name="widget_manage_photo">管理桌面照片</string>
+    <string name="widget_relationship">靠近点 · 相恋花园</string>
+    <string name="widget_anniversary">靠近点 · 纪念日</string>
+    <string name="widget_photo">靠近点 · 桌面照片</string>
+    <string name="widget_countdown">靠近点 · 倒数日</string>
+    <string name="widget_letter">靠近点 · 给你的短笺</string>
+    <string name="widget_agenda">靠近点 · 共同日历</string>
+    <string name="widget_mini_anniversary">靠近点 · 纪念日 1×1</string>
+    <string name="widget_mini_countdown">靠近点 · 倒数日 1×1</string>
+</resources>

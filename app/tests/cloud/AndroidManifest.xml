@@ -1,0 +1,1 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"><application><activity android:name="app.couplespace.twogether.CloudQA" android:permission="android.permission.DUMP" android:exported="true" /><activity android:name="app.couplespace.twogether.AlbumBookUploadQA" android:permission="android.permission.DUMP" android:exported="true" /></application></manifest>

@@ -1,0 +1,4 @@
+<!-- 68 dp of the adaptive icon’s 108 dp canvas keeps both ears inside circular masks. -->
+<inset xmlns:android="http://schemas.android.com/apk/res/android" android:inset="18.5%">
+    <bitmap android:src="@drawable/launcher_pair" android:gravity="fill" android:filter="true" />
+</inset>
