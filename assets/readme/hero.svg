@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+  <title id="title">靠近点 · Twogether</title>
+  <desc id="desc">把日常放进两个人的小世界。一款可自托管的 Android 双人空间。画面从浅草绿花园过渡到靛蓝星夜，兔子与小熊在月光下相伴。</desc>
+  <defs>
+    <linearGradient id="garden-to-night" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F6F8EE"/>
+      <stop offset="0.5" stop-color="#E8F0DD"/>
+      <stop offset="0.76" stop-color="#434267"/>
+      <stop offset="1" stop-color="#191C36"/>
+    </linearGradient>
+    <linearGradient id="sunset" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FFF6E7"/>
+      <stop offset="1" stop-color="#FFDA9C"/>
+    </linearGradient>
+    <clipPath id="canvas">
+      <rect width="1200" height="440" rx="32"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#canvas)">
+    <rect width="1200" height="440" fill="url(#garden-to-night)"/>
+
+    <g fill="#FFDA9C">
+      <circle cx="784" cy="63" r="2.5"/>
+      <circle cx="887" cy="102" r="2"/>
+      <circle cx="1019" cy="53" r="2.5"/>
+      <circle cx="1136" cy="92" r="2"/>
+      <circle cx="1102" cy="224" r="2.5"/>
+      <circle cx="929" cy="181" r="1.5"/>
+    </g>
+    <circle cx="1081" cy="111" r="37" fill="url(#sunset)"/>
+    <circle cx="1098" cy="96" r="36" fill="#252844"/>
+
+    <path d="M584 344C693 266 756 296 828 253C922 196 1056 224 1200 291V440H584Z" fill="#434267"/>
+    <path d="M593 378C739 286 821 363 933 301C1030 247 1105 290 1200 320V440H593Z" fill="#515373"/>
+    <path d="M-20 407C123 342 233 393 361 346C499 296 619 348 735 389L779 440H-20Z" fill="#C7DDA9"/>
+    <path d="M600 418C726 348 835 403 943 356C1042 313 1113 350 1220 376V460H600Z" fill="#68698E"/>
+
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+      <g transform="translate(64 59)">
+        <path d="M0 8C0-3 15-7 21 3C27-7 42-3 42 8C42 20 21 32 21 32S0 20 0 8Z" fill="#E88672"/>
+        <text x="58" y="20" font-size="22" font-weight="600" letter-spacing="2" fill="#52634F">两个人的小世界</text>
+      </g>
+
+      <text x="60" y="175" font-size="88" font-weight="700" letter-spacing="2" fill="#213E31">靠近点</text>
+      <text x="66" y="220" font-size="30" font-weight="600" letter-spacing="5" fill="#285F41">TWOGETHER</text>
+      <text x="64" y="278" font-size="32" font-weight="500" fill="#213E31">把日常，放进两个人的小世界。</text>
+      <text x="66" y="321" font-size="23" fill="#52634F">可自托管的 Android 双人空间</text>
+
+      <g transform="translate(64 365)" font-size="21" font-weight="500" fill="#285F41">
+        <text x="0" y="0">聊天与信件</text>
+        <circle cx="134" cy="-7" r="3" fill="#E88672"/>
+        <text x="156" y="0">共同回忆</text>
+        <circle cx="270" cy="-7" r="3" fill="#E88672"/>
+        <text x="292" y="0">花园与星夜</text>
+      </g>
+    </g>
+
+    <g transform="translate(824 219)">
+      <g transform="rotate(-7 62 70)">
+        <path d="M23 68C4 46 5 7 17 3C32-2 45 35 45 54M61 53C58 25 69-5 83 1C99 8 89 45 80 66" fill="#FFF6E7" stroke="#49372F" stroke-width="5" stroke-linecap="round"/>
+        <path d="M22 49C15 34 15 15 20 13C26 11 34 34 34 47M70 45C70 28 77 10 82 12C88 15 79 37 76 47" fill="none" stroke="#E6AA99" stroke-width="7" stroke-linecap="round"/>
+        <path d="M16 73C18 50 40 43 61 47C85 51 97 72 92 94C87 117 64 129 39 122C16 116 8 94 16 73Z" fill="#FFF6E7" stroke="#49372F" stroke-width="5"/>
+        <circle cx="38" cy="83" r="3" fill="#49372F"/>
+        <circle cx="70" cy="83" r="3" fill="#49372F"/>
+        <path d="M49 94Q54 102 59 94" fill="none" stroke="#49372F" stroke-width="3.5" stroke-linecap="round"/>
+        <ellipse cx="28" cy="96" rx="8" ry="4" fill="#F2B6A5"/>
+        <ellipse cx="79" cy="96" rx="8" ry="4" fill="#F2B6A5"/>
+        <path d="M29 119L24 153H87L78 117" fill="#E88672" stroke="#49372F" stroke-width="5" stroke-linejoin="round"/>
+        <path d="M28 127L82 139" stroke="#FFDA9C" stroke-width="9"/>
+      </g>
+      <g transform="translate(107 17) rotate(7 64 72)">
+        <path d="M18 55C-1 40 6 17 24 21L42 34C55 29 69 29 81 34L100 20C120 14 127 41 108 56C120 76 115 105 96 118C73 135 36 127 19 109C4 92 5 71 18 55Z" fill="#B98958" stroke="#49372F" stroke-width="5" stroke-linejoin="round"/>
+        <ellipse cx="62" cy="91" rx="24" ry="19" fill="#FFE0AA"/>
+        <circle cx="38" cy="75" r="3" fill="#49372F"/>
+        <circle cx="85" cy="75" r="3" fill="#49372F"/>
+        <path d="M57 85Q62 90 67 85M62 89V95M62 95Q54 103 50 95M62 95Q70 103 74 95" fill="none" stroke="#49372F" stroke-width="3.5" stroke-linecap="round"/>
+        <ellipse cx="26" cy="91" rx="8" ry="4" fill="#E9A38F"/>
+        <ellipse cx="97" cy="91" rx="8" ry="4" fill="#E9A38F"/>
+        <path d="M28 119L20 147H103L94 116" fill="#7D9C9A" stroke="#49372F" stroke-width="5" stroke-linejoin="round"/>
+      </g>
+      <path d="M93 137Q105 131 119 139" fill="none" stroke="#49372F" stroke-width="12" stroke-linecap="round"/>
+      <path d="M93 134Q105 128 119 136" fill="none" stroke="#FFF0D2" stroke-width="8" stroke-linecap="round"/>
+      <path d="M87 14C87 3 100 0 105 9C111 0 124 3 124 14C124 24 105 35 105 35S87 24 87 14Z" fill="#E88672"/>
+    </g>
+
+    <g fill="#FFF6E7">
+      <circle cx="766" cy="385" r="5"/><circle cx="756" cy="385" r="5"/><circle cx="771" cy="375" r="5"/><circle cx="771" cy="395" r="5"/><circle cx="781" cy="385" r="5"/>
+      <circle cx="1133" cy="385" r="5"/><circle cx="1123" cy="385" r="5"/><circle cx="1138" cy="375" r="5"/><circle cx="1138" cy="395" r="5"/><circle cx="1148" cy="385" r="5"/>
+    </g>
+    <g fill="#FFDA9C">
+      <circle cx="769" cy="385" r="4"/><circle cx="1136" cy="385" r="4"/>
+    </g>
+  </g>
+</svg>
